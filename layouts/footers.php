@@ -8,7 +8,7 @@
 						<div class="col-md-3 col-xs-6">
 							<div class="footer">
 								<h3 class="footer-title">About Us</h3>
-								<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut.</p>
+								<p>Our store offer best products in our local store.</p>
 								<ul class="footer-links">
 									<li><a href="#"><i class="fa fa-map-marker"></i>Khan Toul Kok, Phnom Penh</a></li>
 									<li><a href="#"><i class="fa fa-phone"></i>+855 16 243 45</a></li>
